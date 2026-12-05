@@ -4,7 +4,7 @@ A command-line logistics assistant for an e-commerce company delivering across G
 
 **Context:** Graph Theory & Operations Research course, Semester 4 (2025–2026), Licence Business Computing (BI track), Esprit School of Business. Team project (5 students).
 
-**My role:** I led the project and wrote, tested and presented all of the code myself, including the final validation session.
+**My role:** I led the project, developed and tested the code, and presented it at the final validation session.
 
 **Stack:** Python · NetworkX · Matplotlib · Requests (REST API) · scikit-learn
 
