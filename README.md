@@ -4,6 +4,8 @@ A command-line logistics assistant for an e-commerce company delivering across G
 
 **Context:** Graph Theory & Operations Research course, Semester 4 (2025–2026), Licence Business Computing (BI track), Esprit School of Business. Team project (5 students).
 
+**My role:** I led the project and wrote, tested and presented all of the code myself, including the final validation session.
+
 **Stack:** Python · NetworkX · Matplotlib · Requests (REST API) · scikit-learn
 
 ![Germany delivery network](docs/network.png)
@@ -55,4 +57,4 @@ Close the network window to start the chatbot.
 
 ## Team
 
-Azza Jouini, Hanna Hmouda, Firas Ben Salem, Salsabil Belhadj, Wajdi Riahi.
+Azza Jouini (lead developer), Hanna Hmouda, Firas Ben Salem, Salsabil Belhadj, Wajdi Riahi.
